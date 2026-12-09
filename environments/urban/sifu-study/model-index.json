@@ -1,0 +1,1832 @@
+{
+  "scope": "Original high-detail model study collection. 51 exportable model variants plus 5 independently openable assembled scenes. Does not imply 51 distinct sculpt families or full-level demo quality.",
+  "manifest_scope": "Paths relative to repository root. Triangles and texture slots read from delivered GLBs.",
+  "chapters": {
+    "l01-squats": "H03",
+    "l02-club": "H5",
+    "l03-museum": "HP03",
+    "l04-tower": "HD04",
+    "l05-sanctuary": "HD03"
+  },
+  "models": [
+    {
+      "level": "l01-squats",
+      "key": "cash-desk",
+      "wave": "h01",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h01/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/cash-desk/lod0.glb",
+          "size": 343084,
+          "sha256": "ecf0d83dfad79c4f7e87e182acdba92da37d6eac479c9c9dbb19c0e80ad8b1ae",
+          "triangles": 2658,
+          "primitives": 10,
+          "materials": 10,
+          "uv": 10,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/cash-desk/lod1.glb",
+          "size": 147060,
+          "sha256": "809e9be0557661b149fa4dd189400778dea17842449d41f93adb4a941b65d736",
+          "triangles": 1114,
+          "primitives": 9,
+          "materials": 9,
+          "uv": 9,
+          "embedded_images": 1
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/cash-desk/lod2.glb",
+          "size": 49436,
+          "sha256": "0587cfdc0c6cfdcc6043316a7bed964a9f3a12616be7c1998312a20c094746d3",
+          "triangles": 302,
+          "primitives": 9,
+          "materials": 9,
+          "uv": 9,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Sorting desk and upper shelf / 钞票分拣台"
+    },
+    {
+      "level": "l01-squats",
+      "key": "skylight",
+      "wave": "h01",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h01/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/skylight/lod0.glb",
+          "size": 589356,
+          "sha256": "6ec0028342aef26a194e9fca90e0d82fb7bfce1ede67a07f67c2be3fc0cec76e",
+          "triangles": 4772,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/skylight/lod1.glb",
+          "size": 223920,
+          "sha256": "25a604387b2adc730fee9fe496454b580a455712b088b8bfd2328c79147f3552",
+          "triangles": 1860,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/skylight/lod2.glb",
+          "size": 57808,
+          "sha256": "55e13eb5c7590688168131b7c3b9662ec43c20e47d0928b44ca3e3cd90253117",
+          "triangles": 516,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Broken greenhouse rooflight / 破损玻璃天窗"
+    },
+    {
+      "level": "l01-squats",
+      "key": "sorted-paper",
+      "wave": "h01",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h01/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/sorted-paper/lod0.glb",
+          "size": 157976,
+          "sha256": "4e290d4784677385cc283be795ce388e7bdb402ebd59a7b57472c3d54cd23d1a",
+          "triangles": 1332,
+          "primitives": 7,
+          "materials": 7,
+          "uv": 7,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/sorted-paper/lod1.glb",
+          "size": 86492,
+          "sha256": "354263d8bfeb457d6e22f3cdab547e8745e596fee2c684a73f82af65e8207f33",
+          "triangles": 756,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/sorted-paper/lod2.glb",
+          "size": 36420,
+          "sha256": "7d93f68bb7c72036ad4b57f5295c2ed18e39e3ebf8ca74ad777099ec9fca5652",
+          "triangles": 288,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Sorted paper bundles / 纸币纸束"
+    },
+    {
+      "level": "l01-squats",
+      "key": "roll-crate",
+      "wave": "h02",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/roll-crate/lod0.glb",
+          "size": 123244,
+          "sha256": "a77e34634895528ecf62e57bcdec4929c661d1663aad68c24da5633ba297a1af",
+          "triangles": 1824,
+          "primitives": 7,
+          "materials": 7,
+          "uv": 7,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/roll-crate/lod1.glb",
+          "size": 76676,
+          "sha256": "01d5c5f0c1fc59f86291161d54f25158301bfd82a17fc07c89f4634bf9a6340f",
+          "triangles": 906,
+          "primitives": 7,
+          "materials": 7,
+          "uv": 7,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/roll-crate/lod2.glb",
+          "size": 34948,
+          "sha256": "0e2b17b378022a3a98a13926d8b3106699d8abe7404412962b99a6a51cac516f",
+          "triangles": 340,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Rolled parcel carton / 卷包纸箱"
+    },
+    {
+      "level": "l01-squats",
+      "key": "twin-crate",
+      "wave": "h02",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/twin-crate/lod0.glb",
+          "size": 210392,
+          "sha256": "bb9459e48076cb711a298232c9b0d40b8ec520ae85fa416e126595aca4a340ce",
+          "triangles": 3332,
+          "primitives": 8,
+          "materials": 8,
+          "uv": 8,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/twin-crate/lod1.glb",
+          "size": 121980,
+          "sha256": "cccf616ca64a05068685d2d388b37f62ecb3128088043d7697c891f215e64506",
+          "triangles": 1544,
+          "primitives": 8,
+          "materials": 8,
+          "uv": 8,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/twin-crate/lod2.glb",
+          "size": 57784,
+          "sha256": "206b91efad6f77cabcceed3be87175d4b05d67aeb28265495f92bc4aaa00c895",
+          "triangles": 588,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Twin parcel carton / 双包料箱"
+    },
+    {
+      "level": "l01-squats",
+      "key": "bench195",
+      "wave": "h03",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/bench195/lod0.glb",
+          "size": 332976,
+          "sha256": "41816d15ff89f016a0f065a96880e4e8175d3829afaff649226e66688bc7f57a",
+          "triangles": 4480,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/bench195/lod1.glb",
+          "size": 126692,
+          "sha256": "880413d0d69ddd6b42440830a66c6c70a862a41a91c7b5d931b0ba28e7771818",
+          "triangles": 1656,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/bench195/lod2.glb",
+          "size": 41700,
+          "sha256": "135871dd7250aadcc06ff06562e411e7281a86fe731a824e777048aa21d0b32b",
+          "triangles": 588,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Upholstered sofa / 布艺沙发 195 cm"
+    },
+    {
+      "level": "l01-squats",
+      "key": "bench230",
+      "wave": "h03",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/bench230/lod0.glb",
+          "size": 384940,
+          "sha256": "99cee96ebd42c6819fad561bcc72da37f4a26863ce728b58acfcb5e0fe9726bf",
+          "triangles": 5600,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/bench230/lod1.glb",
+          "size": 146140,
+          "sha256": "f57e876ebefc6f88f0a5035f5ce165f737f8fbed9f12b9ed578a05df011e1e6c",
+          "triangles": 2032,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/bench230/lod2.glb",
+          "size": 51668,
+          "sha256": "fe5019afe6c11c6f2b2c1148e2141f83786bc187d0f115b676716a343883feb6",
+          "triangles": 756,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Upholstered sofa / 布艺沙发 230 cm"
+    },
+    {
+      "level": "l01-squats",
+      "key": "bench275",
+      "wave": "h03",
+      "source": "environments/urban/sifu-study/l01-squats/_sources/h03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l01-squats/bench275/lod0.glb",
+          "size": 384272,
+          "sha256": "107ce28fab5fa72be28ba5debfceacbef821cf84748d60876d699dcf0cfadf13",
+          "triangles": 5600,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l01-squats/bench275/lod1.glb",
+          "size": 147372,
+          "sha256": "a8b950eb5bbcde41706fe111cde66e1ea632f91dacbd13d72dc5e8da3caacd07",
+          "triangles": 2032,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l01-squats/bench275/lod2.glb",
+          "size": 51668,
+          "sha256": "b056b34c4b3aff6e46ba41b4bcd5f4a4955be7d275bd2bf374cc773ade83af82",
+          "triangles": 756,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Upholstered sofa / 布艺沙发 275 cm"
+    },
+    {
+      "level": "l02-club",
+      "key": "banquette",
+      "wave": "h1",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h1/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/banquette/lod0.glb",
+          "size": 181492,
+          "sha256": "fe67ceb415983420f2336635e00629dabc44cb635227edb7e898f531dd411c70",
+          "triangles": 1452,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/banquette/lod1.glb",
+          "size": 100660,
+          "sha256": "e2215123e71b76c2fe53a1fb80413e22800bc70e1b6c744f09d4a4bc182e1a5a",
+          "triangles": 440,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "U-shaped lounge seat / 卡座"
+    },
+    {
+      "level": "l02-club",
+      "key": "fixture",
+      "wave": "h1",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h1/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/fixture/lod0.glb",
+          "size": 206832,
+          "sha256": "5d43fda88d6d5168b8fbb4225218168cdb80043fb565eccfdf6f8fadab43acb1",
+          "triangles": 2472,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/fixture/lod1.glb",
+          "size": 60216,
+          "sha256": "a070bb71e8e47b68087ae48f518415c17251d251c1ba898ba3d594c95e89b6a5",
+          "triangles": 524,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Moving-head stage light / 活动舞台灯"
+    },
+    {
+      "level": "l02-club",
+      "key": "gate-lintel",
+      "wave": "h1",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h1/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/gate-lintel/lod0.glb",
+          "size": 247212,
+          "sha256": "d7675847683b124b79ac909476d99949072c1bfdb142a38721a4a60cdf2ccf92",
+          "triangles": 2048,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/gate-lintel/lod1.glb",
+          "size": 34604,
+          "sha256": "80affc75537808977087fed4a55d5376b6531c6d2b2402214dc2aa720d014379",
+          "triangles": 300,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Entrance lighting beam / 门楣灯架"
+    },
+    {
+      "level": "l02-club",
+      "key": "paper-lantern",
+      "wave": "h1",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h1/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/paper-lantern/lod0.glb",
+          "size": 500600,
+          "sha256": "2f37919ee8ca8f04130bc2fd30d6a4e09176e1669407742330fd5250047778af",
+          "triangles": 4030,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/paper-lantern/lod1.glb",
+          "size": 94780,
+          "sha256": "bde8eb0b5cec127f61f263c94036e9664b7cc3104612803a2939bed0cf93a107",
+          "triangles": 786,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Paper lantern / 宫灯"
+    },
+    {
+      "level": "l02-club",
+      "key": "tea-table",
+      "wave": "h1",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h1/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/tea-table/lod0.glb",
+          "size": 375300,
+          "sha256": "a518550041349b8038cf885b7dfdbfd4d799fc6bc3e98b58cf41b38377e5de7e",
+          "triangles": 3320,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/tea-table/lod1.glb",
+          "size": 105304,
+          "sha256": "f457515946c7db0c199f1b30c3ceb7404dfdf31c4ba487b6313479d0e9381c3b",
+          "triangles": 960,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Wood lounge table / 茶桌"
+    },
+    {
+      "level": "l02-club",
+      "key": "truss",
+      "wave": "h1",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h1/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/truss/lod0.glb",
+          "size": 48004,
+          "sha256": "a1834471c5a252e8e126103ec92b8b609474bfdc4f70eb8a55d05d7d2f8dad9c",
+          "triangles": 492,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/truss/lod1.glb",
+          "size": 19456,
+          "sha256": "193e4537e092bb36b7d3a07e7141c1f2b2ecfeb2a7cd4ff364aa14d2296acc8f",
+          "triangles": 168,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Suspended lighting truss / 悬吊桁架"
+    },
+    {
+      "level": "l02-club",
+      "key": "bar-bottle",
+      "wave": "h2",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h2/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/bar-bottle/lod0.glb",
+          "size": 39592,
+          "sha256": "4f73f13a1535ac1ef142c51c2bd8dbffdb35fe123a89651255184284c4168632",
+          "triangles": 536,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/bar-bottle/lod1.glb",
+          "size": 12412,
+          "sha256": "b198072ad18625972d1d1798bad0a3971db552d8b0df6354316e08e6b031deb3",
+          "triangles": 146,
+          "primitives": 2,
+          "materials": 2,
+          "uv": 2,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Bar bottle / 酒瓶"
+    },
+    {
+      "level": "l02-club",
+      "key": "food-cart",
+      "wave": "h2",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h2/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/food-cart/lod0.glb",
+          "size": 688764,
+          "sha256": "7901033d05ff11f7c3c78405f4e37a2bec0e55fa6e0b35b132bba008447eafcb",
+          "triangles": 6216,
+          "primitives": 9,
+          "materials": 9,
+          "uv": 9,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/food-cart/lod1.glb",
+          "size": 196428,
+          "sha256": "74c4904a81b5b47b112643544efd72b6e7f69a39e575b9ba9e2e9fc11491174b",
+          "triangles": 1784,
+          "primitives": 8,
+          "materials": 8,
+          "uv": 8,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Canopied food cart / 带棚餐车"
+    },
+    {
+      "level": "l02-club",
+      "key": "leather-bag",
+      "wave": "h2",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h2/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/leather-bag/lod0.glb",
+          "size": 289936,
+          "sha256": "3b8d72a0e1becb97433ed17b06b5d73b39e121eb9473df0eb411920f81f12486",
+          "triangles": 2748,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/leather-bag/lod1.glb",
+          "size": 111200,
+          "sha256": "54a9044f3baef5401bbcb89c7607ff4ac7355240d2d850119827e19d14579392",
+          "triangles": 756,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Hanging training bag / 吊式沙袋"
+    },
+    {
+      "level": "l02-club",
+      "key": "register",
+      "wave": "h2",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h2/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/register/lod0.glb",
+          "size": 169924,
+          "sha256": "1c9e1adc72237c5f4873ae0a27c24940aff7592fc1391c3b62501df1589796fb",
+          "triangles": 1648,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/register/lod1.glb",
+          "size": 41584,
+          "sha256": "84e115c1e11b57a488e36511eb5c61c4efff3cf99067df9c984a27cbe2dd628d",
+          "triangles": 376,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Cash register / 收银机"
+    },
+    {
+      "level": "l02-club",
+      "key": "mixer-bank",
+      "wave": "h3",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h3/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/mixer-bank/lod0.glb",
+          "size": 424888,
+          "sha256": "66c3e94a3ef6715e08de3f0e6814d31a703142f4704f6f3f2f20516914914350",
+          "triangles": 3676,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/mixer-bank/lod1.glb",
+          "size": 117404,
+          "sha256": "9a1b1e2dd14e2254a9b8737fa0467ba16fbdc5e2225abbb01bf068c61c273b28",
+          "triangles": 1084,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Six-channel audio console / 六通道调音台"
+    },
+    {
+      "level": "l02-club",
+      "key": "shrine-dragon",
+      "wave": "h3",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h3/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/shrine-dragon/lod0.glb",
+          "size": 423380,
+          "sha256": "7614ab0533db83df5125ff521a3c353ac36b534478f9e6f60f856e89acb47622",
+          "triangles": 7150,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/shrine-dragon/lod1.glb",
+          "size": 132588,
+          "sha256": "9e3c0060d12c9fbe5d1fe6b16af376c254de7e841dfec80632f5e41ef8924e09",
+          "triangles": 2058,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Coiled-dragon shrine / 盘龙神龛"
+    },
+    {
+      "level": "l02-club",
+      "key": "folded-2160",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/folded-2160/lod0.glb",
+          "size": 146236,
+          "sha256": "cfda563faaebfcb93c53a4cb079a591c398143d81ae3056d4739b8148775f713",
+          "triangles": 1228,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/folded-2160/lod1.glb",
+          "size": 8816,
+          "sha256": "4ced1c764d11dd37327f37e56d0f01449dc7d1c9058560ce9b27432802da938a",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Folded steel portal / 门套 2160 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "folded-2260",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/folded-2260/lod0.glb",
+          "size": 147196,
+          "sha256": "1186f9607ae5939459f45d48a3bef089cad003bbfea2bcf496df568aebdafb39",
+          "triangles": 1228,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/folded-2260/lod1.glb",
+          "size": 8816,
+          "sha256": "27716c0c8ab0980bd981f7566093ca2e09d8497a758f5e534d7bbaf4372f9c46",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Folded steel portal / 门套 2260 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "folded-2360",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/folded-2360/lod0.glb",
+          "size": 147388,
+          "sha256": "00b3ab6aec4ee1c44f6830471f6b1a73dff18b59dcc09bbfe202f458ea9cf2b3",
+          "triangles": 1228,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/folded-2360/lod1.glb",
+          "size": 8816,
+          "sha256": "0093106342666fe65e999930bdbc015ab1e243b4a5a8c084664e1e6368515a5b",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Folded steel portal / 门套 2360 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "folded-2460",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/folded-2460/lod0.glb",
+          "size": 147004,
+          "sha256": "7e891a2d35f941ec4bf6f23165f2838324725d7458de8005e4f8e4889ff24341",
+          "triangles": 1228,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/folded-2460/lod1.glb",
+          "size": 8816,
+          "sha256": "2af24c4f318770308c2b1a865ef29bac233a0e8ce2bdd26d1123f3e8af00500e",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Folded steel portal / 门套 2460 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "folded-2660",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/folded-2660/lod0.glb",
+          "size": 146236,
+          "sha256": "f6a362c5a25f5dc51f3a01392e8f9f6a546fb7ef8c5ae0a3ef5aa2ab5e4b6205",
+          "triangles": 1228,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/folded-2660/lod1.glb",
+          "size": 8816,
+          "sha256": "9be488de332b0fa7f6484141b106c87ba1fa2b6b7e68e3b6acfd144b233a4a6a",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Folded steel portal / 门套 2660 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "folded-2960",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/folded-2960/lod0.glb",
+          "size": 148540,
+          "sha256": "0db0e738b29ae8ed5155e87014b4eb5d3ea9b80f7d201de73c5170034e37ce57",
+          "triangles": 1228,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/folded-2960/lod1.glb",
+          "size": 8816,
+          "sha256": "9fca0e3593f9e65be026ef4ce23fe62cb2e19008046fa928f669a4ca6c07a800",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Folded steel portal / 门套 2960 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "timber-2360",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/timber-2360/lod0.glb",
+          "size": 153712,
+          "sha256": "9a1a3d68d94c90e17f7e8a246ba6b42a3ba6064db87fe36713088396f5577900",
+          "triangles": 1292,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/timber-2360/lod1.glb",
+          "size": 8812,
+          "sha256": "032fce813c93b436894b24d94b3f802e46ea0245c1b4111d41b2700e9a682e58",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Timber portal / 门套 2360 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "timber-2660",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/timber-2660/lod0.glb",
+          "size": 152560,
+          "sha256": "128a362edccd0c7e4e22e52771ef21c257f8c94a9d26eff782a3a4cdd075a170",
+          "triangles": 1292,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/timber-2660/lod1.glb",
+          "size": 8812,
+          "sha256": "cffbef524f148a9ab331d7d760aa746a9b159d3802bc1f2a2465fbec93ff3307",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Timber portal / 门套 2660 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "timber-3120",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/timber-3120/lod0.glb",
+          "size": 156016,
+          "sha256": "85d451e9b9afd5f32f4d93a770262d5d75386ce4efd95331d7e167c16ce11da4",
+          "triangles": 1292,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/timber-3120/lod1.glb",
+          "size": 8812,
+          "sha256": "8707128283d27d35dfc932937864e73999f3c579896e5b8dbe860a33c1b92a32",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Timber portal / 门套 3120 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "timber-3360",
+      "wave": "h4",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h4/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/timber-3360/lod0.glb",
+          "size": 155248,
+          "sha256": "cb71e5c1f708b690bc3a5bd3db651be70cf39b797271275b30bcb7c0931dc461",
+          "triangles": 1292,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/timber-3360/lod1.glb",
+          "size": 8812,
+          "sha256": "dc3ee1b20766408d3628f7c40bbba3a938fe62c46485b229cae825296abced61",
+          "triangles": 84,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 1,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Timber portal / 门套 3360 mm"
+    },
+    {
+      "level": "l02-club",
+      "key": "cage-pendant",
+      "wave": "h5",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h5/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/cage-pendant/lod0.glb",
+          "size": 170316,
+          "sha256": "054c640ab2726f00e1f0bff810fc08e807a0be633f407652c732086a88221c18",
+          "triangles": 1528,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/cage-pendant/lod1.glb",
+          "size": 13096,
+          "sha256": "ab69c972f1375748ea7a2436f58973c44b6fb70b6475e7d3f0e6f002e9371319",
+          "triangles": 104,
+          "primitives": 2,
+          "materials": 2,
+          "uv": 2,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Caged pendant light / 单吊笼灯"
+    },
+    {
+      "level": "l02-club",
+      "key": "chest-shell",
+      "wave": "h5",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h5/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/chest-shell/lod0.glb",
+          "size": 143524,
+          "sha256": "b1bc2038ed800beaac9aba89cf16b8fdc0637f42db1086c46d986c948d4c028f",
+          "triangles": 1248,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/chest-shell/lod1.glb",
+          "size": 75852,
+          "sha256": "44b505062ec34981101848b7933f647eb14985ae30ef4cdd44d36a0bfb897081",
+          "triangles": 660,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Hinged chest body / 火箱箱体"
+    },
+    {
+      "level": "l02-club",
+      "key": "gallery-rail",
+      "wave": "h5",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h5/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/gallery-rail/lod0.glb",
+          "size": 173096,
+          "sha256": "9ed343d672f16b6562953655cdb9017ff5cfb59b3d770f155ac63a5acaacd009",
+          "triangles": 1532,
+          "primitives": 2,
+          "materials": 2,
+          "uv": 2,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/gallery-rail/lod1.glb",
+          "size": 88312,
+          "sha256": "3d8dfdc72a176f6726a9f136de30667c4228acd80a0f79103c4d388a51a9720f",
+          "triangles": 812,
+          "primitives": 2,
+          "materials": 2,
+          "uv": 2,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Timber gallery railing / 木廊栏杆"
+    },
+    {
+      "level": "l02-club",
+      "key": "hinged-lid",
+      "wave": "h5",
+      "source": "environments/urban/sifu-study/l02-club/_sources/h5/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l02-club/hinged-lid/lod0.glb",
+          "size": 55960,
+          "sha256": "16bdb2ca7613a02a98af08eade28f1a5865e5d688aee0d36d1f9419401b5167e",
+          "triangles": 516,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l02-club/hinged-lid/lod1.glb",
+          "size": 34284,
+          "sha256": "a1e6342b1c10224842577e503c9817bdfa380481f6b9583862d19ff07f5f1617",
+          "triangles": 288,
+          "primitives": 2,
+          "materials": 2,
+          "uv": 2,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Hinged chest lid / 可翻箱盖"
+    },
+    {
+      "level": "l03-museum",
+      "key": "m15-exhibit",
+      "wave": "hp01",
+      "source": "environments/urban/sifu-study/l03-museum/_sources/hp01/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l03-museum/m15-exhibit/lod0.glb",
+          "size": 858296,
+          "sha256": "1660d6674521e2ab4fff5beccf5d6eb56843bdda7a2a7d66bd08851613699c5e",
+          "triangles": 8788,
+          "primitives": 8,
+          "materials": 8,
+          "uv": 8,
+          "embedded_images": 2
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l03-museum/m15-exhibit/lod1.glb",
+          "size": 464556,
+          "sha256": "5330f4da81e4f914893a3e76d2d9dbdfe405fef58ac63abcaa109115a2193821",
+          "triangles": 2160,
+          "primitives": 8,
+          "materials": 8,
+          "uv": 8,
+          "embedded_images": 2
+        }
+      ],
+      "display_name": "Painted bronze mask and plinth / 彩漆面具与双层展台"
+    },
+    {
+      "level": "l03-museum",
+      "key": "m02-court",
+      "wave": "hp02",
+      "source": "environments/urban/sifu-study/l03-museum/_sources/hp02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l03-museum/m02-court/lod0.glb",
+          "size": 923332,
+          "sha256": "2d47e86b740bd04a6fa1c8135813240ac81d0dfebc2d354ded5b112094b9fd62",
+          "triangles": 12266,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l03-museum/m02-court/lod1.glb",
+          "size": 230532,
+          "sha256": "011d9983569134ac06da7bbac2030765eb4e4a4c2b0bab647df8ee8fd0560ce7",
+          "triangles": 2572,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Reverse-water court stone rings / 逆瀑中庭弧形石台"
+    },
+    {
+      "level": "l03-museum",
+      "key": "m05-bench",
+      "wave": "hp03",
+      "source": "environments/urban/sifu-study/l03-museum/_sources/hp03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l03-museum/m05-bench/lod0.glb",
+          "size": 416436,
+          "sha256": "cae2862573054777d69d6f9602bc5388694a40ac0bebc07bde1de20de6b6d431",
+          "triangles": 4136,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l03-museum/m05-bench/lod1.glb",
+          "size": 64200,
+          "sha256": "ba3c6906e449ce7ed242c05ffba19b25819253b0e2ba3bfc27514ca4d10dcfe5",
+          "triangles": 616,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Projection room bench / 放映厅长凳"
+    },
+    {
+      "level": "l03-museum",
+      "key": "m05-screen",
+      "wave": "hp03",
+      "source": "environments/urban/sifu-study/l03-museum/_sources/hp03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l03-museum/m05-screen/lod0.glb",
+          "size": 589492,
+          "sha256": "a58b4a238b37b5f7a39e5f34c78a2692459c44ac35ecb44418f6acd2ea38e2e2",
+          "triangles": 4324,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l03-museum/m05-screen/lod1.glb",
+          "size": 140252,
+          "sha256": "d150b6287509659f16187ec53a6d3b0aab4f06aab185e8774cd2a9cc55da5023",
+          "triangles": 540,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Projection screen / 展厅宽银幕"
+    },
+    {
+      "level": "l04-tower",
+      "key": "suspended-bell",
+      "wave": "hd01",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd01/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/suspended-bell/lod0.glb",
+          "size": 632876,
+          "sha256": "366945f4f69bb3ac956fd3b5d60863bbb4e9b1c7d3fb4b23818c3ed73a133563",
+          "triangles": 6754,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/suspended-bell/lod1.glb",
+          "size": 499668,
+          "sha256": "c01788dcb2e8438693993d22d459f190916048c87c439419532fdba3f477fb6c",
+          "triangles": 2700,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/suspended-bell/lod2.glb",
+          "size": 450292,
+          "sha256": "f669726539012a157e30e6258e8a950c7399ca84be1bbba76f6b40338c78dd12",
+          "triangles": 1272,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        }
+      ],
+      "display_name": "Suspended bell / 双相悬钟"
+    },
+    {
+      "level": "l04-tower",
+      "key": "split-rock-shelf",
+      "wave": "hd02",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/split-rock-shelf/lod0.glb",
+          "size": 65800,
+          "sha256": "90b5e9accad5ca6e2549bee63af65be9a6506fe96aacc88f19fe6bbbac844f5f",
+          "triangles": 864,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/split-rock-shelf/lod1.glb",
+          "size": 19928,
+          "sha256": "3704f49a7c6fd539fff6ba5f310d85ad3405aad6a3dd798bc0e91596cf605156",
+          "triangles": 240,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/split-rock-shelf/lod2.glb",
+          "size": 14312,
+          "sha256": "3e8e0aabd2447ce54794b7d332ab0b4f6ddee17bc346ed4d970aa8a66f95d2a8",
+          "triangles": 168,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Split rock ledge / 水平劈裂岩台"
+    },
+    {
+      "level": "l04-tower",
+      "key": "wedge-rock-shard",
+      "wave": "hd02",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/wedge-rock-shard/lod0.glb",
+          "size": 53824,
+          "sha256": "abc12f851b9155d8946a8e35df6155dc7f7c6ea2ed7ad3f3c0ee2cce9058c57d",
+          "triangles": 704,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/wedge-rock-shard/lod1.glb",
+          "size": 16652,
+          "sha256": "6a08b88654abe8104c65af3cea728a5d5fa6683a4706314a33bde0dfea294033",
+          "triangles": 198,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/wedge-rock-shard/lod2.glb",
+          "size": 13216,
+          "sha256": "d07754affbcb8ace7d3439cdc33de000a96276070f959e72209a96de54107c45",
+          "triangles": 154,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Wedge rock shard / 楔状落片"
+    },
+    {
+      "level": "l04-tower",
+      "key": "broken-shoulder-cliff",
+      "wave": "hd02",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/broken-shoulder-cliff/lod0.glb",
+          "size": 67000,
+          "sha256": "b00481518823b941652a867643c1925fe5ac50eb409d2e897371dc610b4e90de",
+          "triangles": 884,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/broken-shoulder-cliff/lod1.glb",
+          "size": 19460,
+          "sha256": "6f9a7fd680db88bce2a055b88317ff2f8678a7029bc96676a1a672b0ebfccd40",
+          "triangles": 234,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/broken-shoulder-cliff/lod2.glb",
+          "size": 15404,
+          "sha256": "63c7d64643a0e68266396b25c6e9c697dc0e2c9bd82123609c4d00aaa8989acf",
+          "triangles": 182,
+          "primitives": 1,
+          "materials": 1,
+          "uv": 0,
+          "embedded_images": 0
+        }
+      ],
+      "display_name": "Broken stratum cliff / 断肩层崖"
+    },
+    {
+      "level": "l04-tower",
+      "key": "executive",
+      "wave": "hd03",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/executive/lod0.glb",
+          "size": 214696,
+          "sha256": "92552800b1a89fd319aea747492528562c1ee7edc1d6201dd525eb02e3ea04df",
+          "triangles": 3596,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 2
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/executive/lod1.glb",
+          "size": 102604,
+          "sha256": "64793a4920a12d91398b2c375b206f32751d1b1cf1e5944d958a927e8cb8dffa",
+          "triangles": 1848,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 2
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/executive/lod2.glb",
+          "size": 50056,
+          "sha256": "6b4d752094dab5b44a13641bfa74088707201c01d05e73825168613dd6212e17",
+          "triangles": 660,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 2
+        }
+      ],
+      "display_name": "Executive desk and monitor / 总裁办公席"
+    },
+    {
+      "level": "l04-tower",
+      "key": "lounge",
+      "wave": "hd03",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/lounge/lod0.glb",
+          "size": 319088,
+          "sha256": "42454efc1299d27d71ea409992c3fec7b0abdae78f0b2e5a8c28ccbf51f46b32",
+          "triangles": 6760,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/lounge/lod1.glb",
+          "size": 148448,
+          "sha256": "7b67c4239bd70d2c2d5c372a25cf93f18db37692f57d06539a66fed9f2a67947",
+          "triangles": 2888,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 1
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/lounge/lod2.glb",
+          "size": 62888,
+          "sha256": "ca3e000072cc097f2aec33796f65079e8b5ec8a36198ad2d2d8f92df96681f86",
+          "triangles": 984,
+          "primitives": 3,
+          "materials": 3,
+          "uv": 3,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Waiting lounge seat / 候客长座"
+    },
+    {
+      "level": "l04-tower",
+      "key": "reception",
+      "wave": "hd03",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/reception/lod0.glb",
+          "size": 220772,
+          "sha256": "5dbfcf6f261d32e42b795e9cb62f192617e8ae46829a1e2688b1908015d8c687",
+          "triangles": 3344,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/reception/lod1.glb",
+          "size": 72752,
+          "sha256": "483da8ef33a0d0769716471d47bed205a114f1a8e0c0f97b0685e79d95fade86",
+          "triangles": 968,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/reception/lod2.glb",
+          "size": 71488,
+          "sha256": "f0f208f586ca6a5924a3ab07a83a49325b1f0db3e870c6354173f0786121ef76",
+          "triangles": 896,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        }
+      ],
+      "display_name": "Lobby reception desk / 大厅接待台"
+    },
+    {
+      "level": "l04-tower",
+      "key": "case-rack",
+      "wave": "hd04",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd04/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/case-rack/lod0.glb",
+          "size": 164720,
+          "sha256": "3261c1feb82d90a1c6035595ec5f92ad1da0bc8d6befc4d32b8bea8538df369e",
+          "triangles": 3264,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 1
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/case-rack/lod1.glb",
+          "size": 94180,
+          "sha256": "cd7be4e359f19cb7a3dba0216a8fd5b8221a7d61cf5c8600ef503dd39ca90c62",
+          "triangles": 1388,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 1
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/case-rack/lod2.glb",
+          "size": 68012,
+          "sha256": "9a6e8bcfc916d563747aff8eb48a3aafcc8bec5d41627ad4b81544e541c12822",
+          "triangles": 1028,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 1
+        }
+      ],
+      "display_name": "Archive display rack / 地下档案架"
+    },
+    {
+      "level": "l04-tower",
+      "key": "evidence",
+      "wave": "hd04",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd04/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/evidence/lod0.glb",
+          "size": 295212,
+          "sha256": "4485fe8319eb5078b86da848ea52e298f7f1ccb487ab10f4d2d0d7c41088a66c",
+          "triangles": 3912,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 2
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/evidence/lod1.glb",
+          "size": 207948,
+          "sha256": "93a1c90a09e3a2d55fc93e29f4cae9376c13ac4d4be7d37b3ddf2acb4b56d39b",
+          "triangles": 1516,
+          "primitives": 5,
+          "materials": 5,
+          "uv": 5,
+          "embedded_images": 2
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/evidence/lod2.glb",
+          "size": 168412,
+          "sha256": "c67bf668988c024d7f125c8c554cb17a5272e1b2f3182846a2d6a9ebf6eb5a15",
+          "triangles": 328,
+          "primitives": 4,
+          "materials": 4,
+          "uv": 4,
+          "embedded_images": 2
+        }
+      ],
+      "display_name": "Archive evidence board / 竖卷资料墙"
+    },
+    {
+      "level": "l04-tower",
+      "key": "study-desk",
+      "wave": "hd04",
+      "source": "environments/urban/sifu-study/l04-tower/_sources/hd04/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l04-tower/study-desk/lod0.glb",
+          "size": 211872,
+          "sha256": "874221a78a79aa5e09cee9fdab9a49bff9325bf3aec15d44c47101086b4cf2b4",
+          "triangles": 1380,
+          "primitives": 7,
+          "materials": 7,
+          "uv": 7,
+          "embedded_images": 2
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l04-tower/study-desk/lod1.glb",
+          "size": 179680,
+          "sha256": "93ab3e843bdc849dfe7433e806d75f951f2c2e9402c8ebfebca5c038e0d01ff5",
+          "triangles": 452,
+          "primitives": 7,
+          "materials": 7,
+          "uv": 7,
+          "embedded_images": 2
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l04-tower/study-desk/lod2.glb",
+          "size": 168528,
+          "sha256": "1a944a6ceb37eae7f9320079d22f001b43566b4677358788c0e66769230fcf98",
+          "triangles": 252,
+          "primitives": 6,
+          "materials": 6,
+          "uv": 6,
+          "embedded_images": 2
+        }
+      ],
+      "display_name": "Archive writing desk / 资料桌"
+    },
+    {
+      "level": "l05-sanctuary",
+      "key": "sanctuary-stone",
+      "wave": "hd01",
+      "source": "environments/urban/sifu-study/l05-sanctuary/_sources/hd01/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l05-sanctuary/sanctuary-stone/lod0.glb",
+          "size": 668120,
+          "sha256": "324ba0dff71aefefda6aa4312d04da07500f27e6f9cf8fc14d4ef04588144e38",
+          "triangles": 5128,
+          "primitives": 3,
+          "materials": 1,
+          "uv": 3,
+          "embedded_images": 3
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l05-sanctuary/sanctuary-stone/lod1.glb",
+          "size": 562320,
+          "sha256": "325d0ce910942fe5eaddf33400f2c1171f2530e557b63769cd4a11dbc1d6db4b",
+          "triangles": 1760,
+          "primitives": 3,
+          "materials": 1,
+          "uv": 3,
+          "embedded_images": 3
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l05-sanctuary/sanctuary-stone/lod2.glb",
+          "size": 529332,
+          "sha256": "5af35505a01f1c7d31a94b89eb2bfb35a8da2897c52b5123621e3aface2e32f7",
+          "triangles": 744,
+          "primitives": 3,
+          "materials": 1,
+          "uv": 3,
+          "embedded_images": 3
+        }
+      ],
+      "display_name": "Pierced stone sculpture / 穿孔冥想石像"
+    },
+    {
+      "level": "l05-sanctuary",
+      "key": "kitchen-service",
+      "wave": "hd02",
+      "source": "environments/urban/sifu-study/l05-sanctuary/_sources/hd02/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l05-sanctuary/kitchen-service/lod0.glb",
+          "size": 874764,
+          "sha256": "bc7bb8e81ade52277bd8d5b82d38cbbb8befb4015a1d0c64e8f069ee3c730851",
+          "triangles": 9000,
+          "primitives": 9,
+          "materials": 9,
+          "uv": 9,
+          "embedded_images": 6
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l05-sanctuary/kitchen-service/lod1.glb",
+          "size": 437520,
+          "sha256": "951f9c9c343ae2362718db81cf9bb7021d0667d06d34714334587e659cbac519",
+          "triangles": 4870,
+          "primitives": 9,
+          "materials": 9,
+          "uv": 9,
+          "embedded_images": 6
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l05-sanctuary/kitchen-service/lod2.glb",
+          "size": 273508,
+          "sha256": "f72f7660d411635b9059a1941ad30084997e6d1095e7258fc9c518107045ace8",
+          "triangles": 2444,
+          "primitives": 8,
+          "materials": 8,
+          "uv": 8,
+          "embedded_images": 6
+        }
+      ],
+      "display_name": "Serving sideboard and shrine / 靠墙备餐神龛柜"
+    },
+    {
+      "level": "l05-sanctuary",
+      "key": "reception-group",
+      "wave": "hd03",
+      "source": "environments/urban/sifu-study/l05-sanctuary/_sources/hd03/source.blend",
+      "lods": [
+        {
+          "lod": 0,
+          "path": "environments/urban/sifu-study/l05-sanctuary/reception-group/lod0.glb",
+          "size": 812052,
+          "sha256": "5f45f1b55a99134bffe0ed8dbb43b0320b10d54a81e01f0299325589b5312691",
+          "triangles": 13152,
+          "primitives": 10,
+          "materials": 10,
+          "uv": 10,
+          "embedded_images": 6
+        },
+        {
+          "lod": 1,
+          "path": "environments/urban/sifu-study/l05-sanctuary/reception-group/lod1.glb",
+          "size": 399812,
+          "sha256": "b5c86851831a19be088db0ca4749ca09da3373e24a57fcaf67c9dfc53fcd5515",
+          "triangles": 5880,
+          "primitives": 10,
+          "materials": 10,
+          "uv": 10,
+          "embedded_images": 6
+        },
+        {
+          "lod": 2,
+          "path": "environments/urban/sifu-study/l05-sanctuary/reception-group/lod2.glb",
+          "size": 235280,
+          "sha256": "34ad0274f0228241510d0a50fe91ced790aa6b6c70f74a589f984ba6c9613d7a",
+          "triangles": 2184,
+          "primitives": 10,
+          "materials": 10,
+          "uv": 10,
+          "embedded_images": 6
+        }
+      ],
+      "display_name": "Reception table, sofas, and reading material / 接待圆桌与软座"
+    }
+  ],
+  "source_archives": {
+    "l01-squats": "5a83d0ed4032afb6ab3839b2d901b1917f97929f8332a5d2083be847d6dafb32",
+    "l02-club": "6c52728a8afc53140191259f7519ea419fe4d64dc677f89a79cf7f8818c9df48",
+    "l03-museum": "8cd6a17c29c309dd8e168b807822cb6f78cf16fe01059e8cb444b1b2888edf2a",
+    "l04-tower": "3d5b5ed550fa9695d61214dc2f5363a963ac55795414d40ebf5bf155d2a058b0",
+    "l05-sanctuary": "f1684b07a2e7ace8580c5a02d20a59137552347feb47d8d70356aef3b8a9a3e1"
+  }
+}

@@ -7,3 +7,4 @@
 | 模型 | 类别 | 预览 |
 | --- | --- | --- |
 | [北岬 07 · Signal 07](environments/coastal/signal-07/) | 海岸环境微缩场景 | [渲染图](environments/coastal/signal-07/render.png) |
+| [五关环境模型 · Sifu Study](environments/urban/sifu-study/) | 场景布置、可编辑资产与游戏 LOD | [资产索引](environments/urban/sifu-study/README.md) |
