@@ -1,0 +1,64 @@
+{
+  "width_variants": {
+    "folded_2360": {
+      "width_m": 2.36,
+      "source_clear_width_m": 2.09,
+      "source_clear_height_m": 2.525,
+      "material": "metal"
+    },
+    "folded_2960": {
+      "width_m": 2.96,
+      "source_clear_width_m": 2.69,
+      "source_clear_height_m": 2.525,
+      "material": "metal"
+    },
+    "folded_2160": {
+      "width_m": 2.16,
+      "source_clear_width_m": 1.89,
+      "source_clear_height_m": 2.525,
+      "material": "metal"
+    },
+    "folded_2260": {
+      "width_m": 2.26,
+      "source_clear_width_m": 1.99,
+      "source_clear_height_m": 2.525,
+      "material": "metal"
+    },
+    "folded_2660": {
+      "width_m": 2.66,
+      "source_clear_width_m": 2.39,
+      "source_clear_height_m": 2.525,
+      "material": "metal"
+    },
+    "folded_2460": {
+      "width_m": 2.46,
+      "source_clear_width_m": 2.19,
+      "source_clear_height_m": 2.525,
+      "material": "metal"
+    },
+    "timber_3360": {
+      "width_m": 3.36,
+      "source_clear_width_m": 3.09,
+      "source_clear_height_m": 2.525,
+      "material": "wood"
+    },
+    "timber_2360": {
+      "width_m": 2.36,
+      "source_clear_width_m": 2.09,
+      "source_clear_height_m": 2.525,
+      "material": "wood"
+    },
+    "timber_2660": {
+      "width_m": 2.66,
+      "source_clear_width_m": 2.39,
+      "source_clear_height_m": 2.525,
+      "material": "wood"
+    },
+    "timber_3120": {
+      "width_m": 3.12,
+      "source_clear_width_m": 2.85,
+      "source_clear_height_m": 2.525,
+      "material": "wood"
+    }
+  }
+}
